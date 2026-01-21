@@ -104,7 +104,7 @@ wait_for_start()
 run = True 
 while run: 
     mouse = pygame.mouse.get_pressed()
-
+    keys = pygame.key.get_pressed()
     mouse_pos = pygame.mouse.get_pos()
 
     for event in pygame.event.get():
@@ -114,12 +114,12 @@ while run:
         if event.type == spawn:
             pipe_list.extend(pipe_spawn(screen_width+50))
 
-    if mouse[0]:  
-        # bird_rect.y += 10
-        modi_rect.y += 10 
-    if mouse[2]:  
-        # bird_rect.y -= 10 
-        modi_rect.y -= 10 
+    if keys[pygame.K_s]:
+        modi_rect.y += 5
+
+    if keys[pygame.K_w]:
+        modi_rect.y -= 5
+
 
     screen.blit(bg, (0, 0))
 
