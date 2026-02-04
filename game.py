@@ -10,7 +10,7 @@ start = 0
 game_active = True
 
 screen = pygame.display.set_mode((screen_width, screen_height))
-pygame.display.set_caption("Flappy Bird")
+pygame.display.set_caption("Modi Bird")
 
 bg = pygame.image.load("./assets/background.png").convert_alpha()
 base = pygame.image.load("./assets/base.png").convert_alpha()
@@ -37,7 +37,7 @@ button_rect = pygame.Rect(80, 250, 100, 100)
 def start_menu():
     screen.fill((135, 206, 250))
 
-    title = font.render("Flappy Bird", True, (255, 255, 255))
+    title = font.render("Modi Bird", True, (255, 255, 255))
     screen.blit(title, title.get_rect(center=(130, 200)))
 
     pygame.draw.rect(screen, (0, 200, 0), button_rect, border_radius=15)
